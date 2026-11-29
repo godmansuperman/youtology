@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="description" content="The Beginning by Adam King — a novel of Lordship. When Joshua discovers he has been chosen to save his world from total annihilation, his journey reveals the spiritual law that makes all other laws work. EPUB and PDF, $12.99." />
+  <link rel="icon" href="data:," />
+  <title>The Beginning — Adam King</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,650&display=swap');
+
+    :root {
+      color-scheme: light dark;
+      --bg: #f4f7f8;
+      --surface: #ffffff;
+      --surface-2: #eaf0f2;
+      --ink: #0a2234;
+      --muted: #486173;
+      --line: #cbd7dd;
+      --accent: #a44a25;
+      --accent-ink: #ffffff;
+      --deep: #071d2e;
+      --on-deep: #f6fafc;
+      --on-deep-muted: #bfd0da;
+      --focus: #d86935;
+      --shadow: 0 20px 50px rgba(13, 35, 50, .12);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #07131d;
+        --surface: #0d202e;
+        --surface-2: #142b3b;
+        --ink: #f5f8fa;
+        --muted: #b7c7d1;
+        --line: #2d4554;
+        --accent: #e27b49;
+        --accent-ink: #101820;
+        --deep: #040d14;
+        --on-deep: #f7fafb;
+        --on-deep-muted: #b8cbd6;
+        --focus: #ff9b67;
+        --shadow: 0 20px 55px rgba(0,0,0,.32);
+      }
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "DM Sans", sans-serif;
+      line-height: 1.6;
+    }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; }
+    a:focus-visible { outline: 3px solid var(--focus); outline-offset: 4px; }
+
+    .topbar {
+      width: min(1120px, calc(100% - 2.5rem));
+      margin: 0 auto;
+      padding: 1.15rem 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .topbar a { text-decoration: none; font-weight: 700; }
+    .topbar a:hover { text-decoration: underline; text-underline-offset: .25rem; }
+
+    .page {
+      width: min(1120px, calc(100% - 2.5rem));
+      margin: 0 auto;
+      padding: 2rem 0 5rem;
+    }
+    .book {
+      display: grid;
+      grid-template-columns: minmax(240px, 340px) minmax(0, 1fr);
+      gap: 3rem;
+      align-items: start;
+    }
+    .cover img {
+      width: 100%;
+      height: auto;
+      border-radius: .5rem;
+      box-shadow: var(--shadow);
+    }
+    .book h1 {
+      margin: 0 0 .4rem;
+      font-family: "Newsreader", serif;
+      font-size: clamp(2.4rem, 5vw, 3.6rem);
+      line-height: 1.05;
+      letter-spacing: -.03em;
+    }
+    .subtitle {
+      margin: 0 0 .6rem;
+      font-family: "Newsreader", serif;
+      font-size: 1.5rem;
+      line-height: 1.2;
+      color: var(--muted);
+    }
+    .scripture {
+      margin: 0 0 1.4rem;
+      color: var(--muted);
+      font-size: 1rem;
+      font-style: italic;
+    }
+    .byline {
+      margin: 0 0 1.4rem;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+    .price {
+      margin: 0 0 1.4rem;
+      font-family: "Newsreader", serif;
+      font-size: 2rem;
+      font-weight: 650;
+    }
+    .price span { color: var(--muted); font-family: "DM Sans", sans-serif; font-size: 1rem; font-weight: 400; }
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 52px;
+      padding: .85rem 1.6rem;
+      border-radius: .45rem;
+      background: var(--accent);
+      color: var(--accent-ink);
+      font-weight: 700;
+      font-size: 1.05rem;
+      text-decoration: none;
+    }
+    .button:hover { background: #c96537; }
+    .buy-note { margin: .8rem 0 0; color: var(--muted); font-size: .92rem; }
+    .intro { margin-top: 2.2rem; font-size: 1.08rem; }
+    .intro p { margin: 0 0 1rem; }
+    .intro em { font-family: "Newsreader", serif; font-size: 1.2rem; }
+
+    .chapters { margin-top: 3.5rem; }
+    .chapters h2 {
+      margin: 0 0 1.2rem;
+      font-family: "Newsreader", serif;
+      font-size: clamp(1.8rem, 4vw, 2.6rem);
+      line-height: 1.1;
+      letter-spacing: -.02em;
+    }
+    .chapters ol {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      border-top: 1px solid var(--line);
+      columns: 2;
+      column-gap: 3rem;
+    }
+    .chapters li {
+      padding: .7rem 0;
+      border-bottom: 1px solid var(--line);
+      break-inside: avoid;
+    }
+    .chapters .num { color: var(--accent); font-weight: 700; margin-right: .5rem; }
+
+    .details {
+      margin-top: 3.5rem;
+      padding: 1.6rem 1.8rem;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: .6rem;
+    }
+    .details h2 {
+      margin: 0 0 .8rem;
+      font-family: "Newsreader", serif;
+      font-size: 1.5rem;
+    }
+    .details ul { margin: 0; padding-left: 1.2rem; }
+    .details li { margin-bottom: .35rem; }
+
+    footer {
+      background: var(--surface-2);
+      border-top: 1px solid var(--line);
+    }
+    .footer-inner {
+      width: min(1120px, calc(100% - 2.5rem));
+      margin: 0 auto;
+      padding: 2rem 0;
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .footer-inner p { margin: 0; color: var(--muted); }
+    .footer-inner a { font-weight: 700; text-underline-offset: .25rem; }
+
+    @media (max-width: 760px) {
+      .book { grid-template-columns: 1fr; gap: 1.8rem; }
+      .cover { max-width: 340px; }
+      .button { width: 100%; }
+      .chapters ol { columns: 1; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="topbar" aria-label="Primary navigation">
+    <a href="./">← Youtology</a>
+    <a href="./">Home</a>
+  </nav>
+
+  <main class="page">
+    <div class="book">
+      <div class="cover">
+        <img src="the-beginning-cover.webp" alt="Cover of The Beginning by Adam King — a young man seen from behind on a rocky height, looking toward golden light breaking through dark storm clouds over a shadowed world" />
+      </div>
+      <div>
+        <h1>The Beginning</h1>
+        <p class="subtitle">A Novel of Lordship</p>
+        <p class="scripture">&ldquo;Let Your Journey Begin!&rdquo;</p>
+        <p class="byline">by Adam King</p>
+        <p class="price">$12.99 <span>one-time purchase</span></p>
+        <a class="button" href="https://buy.stripe.com/00wdRaf5ldCM5vWcdDcbC1u">Buy The Beginning — $12.99</a>
+        <p class="buy-note">Secure checkout with Stripe. After your purchase, the book files are emailed to you.</p>
+        <div class="intro">
+          <p>When Joshua discovers he has been chosen to save his world from total annihilation, he embarks on a journey that takes him to different realms, in different times. He is joined by his friends as the journey unfolds — and by the words he hears along the way.</p>
+          <p>This story was created out of the idea of revealing a spiritual principle we find on nearly every page of the Bible. This principle is called <em>&ldquo;Lordship.&rdquo;</em> It is the spiritual law that makes all other laws work, natural and spiritual. It is the conduit by which we give and receive God&rsquo;s life on a daily basis.</p>
+          <p>How does this law work? It works by hearing words, and then submitting our lives to them. In essence, making them the Lord of our life. Many things that take place in this story could only take place as people obeyed the words spoken.</p>
+          <p>I pray that you will see this truth threaded throughout the whole book, and see the power that will also go to work on your behalf as you <em>hear and obey</em>.</p>
+        </div>
+      </div>
+    </div>
+
+    <section class="chapters" aria-labelledby="chapters-heading">
+      <h2 id="chapters-heading">What&rsquo;s inside</h2>
+      <ol>
+        <li><span class="num">&mdash;</span>A Word From The Author</li>
+        <li><span class="num">&mdash;</span>List Of Characters</li>
+        <li><span class="num">&mdash;</span>Prologue</li>
+        <li><span class="num">1</span>Called</li>
+        <li><span class="num">2</span>Hidden Exposure</li>
+        <li><span class="num">3</span>Processing</li>
+        <li><span class="num">4</span>Double Vision</li>
+        <li><span class="num">5</span>Bailey&rsquo;s Rose</li>
+        <li><span class="num">6</span>Thunder</li>
+        <li><span class="num">7</span>Two Be Dead</li>
+        <li><span class="num">8</span>The Ring</li>
+        <li><span class="num">9</span>Wrapped In Light</li>
+        <li><span class="num">10</span>The Egyptian</li>
+        <li><span class="num">11</span>The Spy</li>
+        <li><span class="num">12</span>The Covenant</li>
+        <li><span class="num">13</span>Two Worlds Collide</li>
+        <li><span class="num">14</span>The Full Bag</li>
+        <li><span class="num">15</span>A Journey Begins</li>
+        <li><span class="num">16</span>Unexpected News</li>
+        <li><span class="num">17</span>The Locker</li>
+        <li><span class="num">18</span>The Sphinx</li>
+        <li><span class="num">19</span>In Search Of Gold</li>
+        <li><span class="num">20</span>The Blue Flame</li>
+        <li><span class="num">21</span>A New Jurisdiction</li>
+        <li><span class="num">22</span>Intuition Flows</li>
+        <li><span class="num">23</span>The Round Table</li>
+        <li><span class="num">24</span>Army From Above</li>
+        <li><span class="num">25</span>Unicorn With A Heart</li>
+        <li><span class="num">26</span>Sinking Sand</li>
+        <li><span class="num">27</span>Retaliation</li>
+        <li><span class="num">28</span>History Of The Rings</li>
+        <li><span class="num">29</span>Alive</li>
+        <li><span class="num">30</span>Convergence</li>
+        <li><span class="num">31</span>The Secret Door</li>
+        <li><span class="num">32</span>In The Eye Of The Earth</li>
+        <li><span class="num">33</span>Power Beam</li>
+        <li><span class="num">34</span>Wings Of The Spirit</li>
+        <li><span class="num">35</span>The Battle Begins</li>
+        <li><span class="num">36</span>The Battle Onward</li>
+        <li><span class="num">37</span>The Battle Ends</li>
+        <li><span class="num">38</span>The Unending</li>
+        <li><span class="num">39</span>The Staff Of Light</li>
+        <li><span class="num">40</span>The Truth</li>
+        <li><span class="num">&mdash;</span>Epilogue</li>
+      </ol>
+    </section>
+
+    <section class="details" aria-labelledby="details-heading">
+      <h2 id="details-heading">What you get</h2>
+      <ul>
+        <li><strong>EPUB</strong> — for your e-reader, phone, or tablet. Turns pages like a book.</li>
+        <li><strong>PDF</strong> — 416 pages, easy to read on any screen or print.</li>
+        <li>Both files are emailed to you after purchase.</li>
+        <li>40 chapters plus front matter and the Epilogue — about 95,400 words.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <p>© 2026 Adam King — Youtology</p>
+      <p><a href="./">Back to Youtology</a></p>
+    </div>
+  </footer>
+</body>
+</html>
